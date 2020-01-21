@@ -9,7 +9,7 @@ The rank of a node is defined to be the length of its *right spine* (i.e., the r
 
 With respect to the construction given in [Wikipedia](https://en.wikipedia.org/wiki/Leftist_tree), we reproduce it by adding one element at a time:
 
-||||
+|Steps 1, 4 and 7|Steps 2, 5 and 8|Steps 3, 6 and 9|
 |:---:|:---:|:---:|
 |![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-1.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-2.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-3.png)|
 |![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-4.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-5.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-6.png)|
