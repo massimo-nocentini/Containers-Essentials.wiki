@@ -11,6 +11,130 @@ We represent a leftist heap with the usual representation of binary trees attach
 <img src="https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/empty.png"/>
 </div>
 
+# Implementation
+
+## `add:`
+
+```smalltalk
+LeftistHeap>>add: anObject
+	^ self mergeHeapNode: (LeftistHeap leaf: anObject)
+```
+
+## `merge:`
+
+```smalltalk
+LeftistHeapEmpty>>merge: aLeftistHeap
+	^ aLeftistHeap
+
+LeftistHeapNode>>merge: aLeftistHeap
+	^ aLeftistHeap mergeHeapNode: self
+```
+
+where the dispatched message `mergeHeapNode:` reads as follows
+
+```smalltalk
+LeftistHeapEmpty>>mergeHeapNode: aNode
+	^ aNode
+
+LeftistHeapNode>>mergeHeapNode: aNode
+	| w |
+	w := aNode value.
+	^ value <= w
+		ifTrue: [ self
+				insert: value
+				left: previousLink
+				right: (nextLink mergeHeapNode: aNode)
+				rankComparer: #< ]
+		ifFalse: [ self
+				insert: w
+				left: aNode previousLink
+				right: (aNode nextLink mergeHeapNode: self)
+				rankComparer: #< ]
+
+LeftistHeapNode>>insert: aValue left: leftHeap right: rightHeap rankComparer: aBlock
+	| v w |
+	v := leftHeap rank.
+	w := rightHeap rank.
+	^ (aBlock value: v value: w)
+		ifTrue: [ self class new
+				rank: v + 1;
+				value: aValue;
+				previousLink: rightHeap;
+				nextLink: leftHeap;
+				yourself ]
+		ifFalse: [ self class new
+				rank: w + 1;
+				value: aValue;
+				previousLink: leftHeap;
+				nextLink: rightHeap;
+				yourself ]
+```
+
+## `min:`
+
+```smalltalk
+LeftistHeapEmpty>>min
+	CollectionIsEmpty signal
+
+LeftistHeapNode>>min
+	^ self value
+```
+
+## `pop:`
+
+```smalltalk
+LeftistHeapEmpty>>pop
+	CollectionIsEmpty signal
+
+LeftistHeapNode>>pop
+	^ previousLink merge: nextLink
+```
+
+## `isEmpty`
+
+```smalltalk
+LeftistHeapEmpty>>isEmpty
+	^ true
+
+LeftistHeapNode>>isEmpty
+	^ false
+```
+
+---
+
+## `empty`
+
+```smalltalk
+LeftistHeap class>>empty
+	^ LeftistHeapEmpty new
+		rank: 0;
+		yourself
+```
+
+## `leaf:`
+
+```smalltalk
+LeftistHeap class>>leaf: anObject
+	^ LeftistHeapNode new
+		rank: 1;
+		value: anObject;
+		previousLink: self empty;
+		nextLink: self empty;
+		yourself
+```
+
+## `fromSequenceableCollection:`
+
+```smalltalk
+LeftistHeap class>>fromSequenceableCollection: aCollection
+	^ aCollection size = 1
+		ifTrue: [ self leaf: aCollection first ]
+		ifFalse: [ | halves |
+			halves := aCollection halves.
+			(self fromSequenceableCollection: halves first)
+				merge: (self fromSequenceableCollection: halves second) ]
+```
+
 # Examples
 
 ## Wikipedia
