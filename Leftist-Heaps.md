@@ -7,7 +7,9 @@ The rank of a node is defined to be the length of its *right spine* (i.e., the r
 
 We represent a leftist heap with the usual representation of binary trees attaching to each node the corresponding *rank* value; thus, an empty heap looks like 
 
-![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/empty.png)
+<div align="center">
+<img src="https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/empty.png"/>
+</div>
 
 # Examples
 
