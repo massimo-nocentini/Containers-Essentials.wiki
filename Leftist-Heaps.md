@@ -23,6 +23,15 @@ With respect to the construction given in [Wikipedia](https://en.wikipedia.org/w
 |![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-4.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-5.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-6.png)|
 |![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-7.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-8.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-9.png)|
 
+Of course, we can go backwards and empty it by repeat sending the `pop` message:
+
+|Steps 1, 4 and 7|Steps 2, 5 and 8|Steps 3, 6 and 9|
+|:---:|:---:|:---:|
+|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-8.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-7.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-6.png)|
+|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-5.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-4.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-3.png)|
+|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-2.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-1.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-0.png)|
+
+
 ## A more complex example
 
 On one hand, inserting 40 *already sorted* elements, namely the interval `(1 to: 40)`, into a leftist heap produces the following representation:
