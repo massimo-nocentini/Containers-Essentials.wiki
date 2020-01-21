@@ -5,7 +5,13 @@ The rank of any left child is at least as large as the rank of its right sibling
 
 The rank of a node is defined to be the length of its *right spine* (i.e., the rightmost path from the node in question to an empty node); a simple consequence of the leftist property is that the right spine of any node is always the shortest path to an empty node.
 
-![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/ordered.png)
+We represent a leftist heap with the usual representation of binary trees attaching to each node the corresponding *rank* value; thus, an empty heap looks like 
+
+![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/empty.png)
+
+# Examples
+
+## Wikipedia
 
 With respect to the construction given in [Wikipedia](https://en.wikipedia.org/wiki/Leftist_tree), we reproduce it by adding elements `#(4 8 10 9 1 3 5 6 11)` one at a time from left to right:
 
@@ -15,5 +21,18 @@ With respect to the construction given in [Wikipedia](https://en.wikipedia.org/w
 |![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-4.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-5.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-6.png)|
 |![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-7.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-8.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-9.png)|
 
+## A more complex example
+
+On one hand, inserting 40 *already sorted* elements, namely the interval `(1 to: 40)`, into a leftist heap produces the following representation:
+
+![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/sorted.png)
+
+On the other hand, inserting the same element in reversed order produces:
+
+![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/reversed.png)
+
+Finally, shuffling the 40 elements and inserting them produces:
+
+![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/shuffled.png)
 
 [Okasaki]: https://doi.org/10.1017/CBO9780511530104.004 "[Okasaki, C. (1998). Some Familiar Data Structures in a Functional Setting. In Purely Functional Data Structures (pp. 17-30). Cambridge: Cambridge University Press]"
