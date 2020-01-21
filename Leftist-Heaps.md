@@ -1,4 +1,9 @@
-Our implementation of *Leftist Heaps* is taken from [Okasaki, C. (1998). Some Familiar Data Structures in a Functional Setting. In Purely Functional Data Structures (pp. 17-30). Cambridge: Cambridge University Press][1].
+According to [Okasaki, C. (1998). Some Familiar Data Structures in a Functional Setting. In Purely Functional Data Structures (pp. 17-30). Cambridge: Cambridge University Press][1], a **leftist heap** is a heap-ordered binary tree that satisfy the following:
+
+>**Leftist property**.<br>
+The rank of any left child is at least as large as the rank of its right sibling. <br>
+
+The rank of a node is defined to be the length of its *right spine* (i.e., the rightmost path from the node in question to an empty node); a simple consequence of the leftist property is that the right spine of any node is always the shortest path to an empty node.
 
 ![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/ordered.png)
 
