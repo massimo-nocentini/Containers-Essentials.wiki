@@ -5,7 +5,7 @@ The rank of any left child is at least as large as the rank of its right sibling
 
 The rank of a node is defined to be the length of its *right spine* (i.e., the rightmost path from the node in question to an empty node); a simple consequence of the leftist property is that the right spine of any node is always the shortest path to an empty node.
 
-We represent a leftist heap with the usual representation of binary trees attaching to each node ▢ the corresponding *rank* value `r` as ▢<sub>(`r`)</sub>; in particular, the empty heap uses the • symbol and looks like this
+We represent a leftist heap with the usual representation of binary trees attaching to each node ▢ the corresponding *rank* value `r` as ▢<sub>(`r`)</sub>; in particular, the empty heap uses the • symbol and looks like
 <div align="center">
 <img src="https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/empty.png"/>
 </div>
@@ -53,33 +53,34 @@ LeftistHeapNode>>mergeHeapNode: aNode
 		ifTrue: [ self
 				insert: value
 				left: previousLink
-				right: (nextLink mergeHeapNode: aNode)
-				rankComparer: #< ]
+				right: (nextLink mergeHeapNode: aNode) ]
 		ifFalse: [ self
 				insert: w
 				left: aNode previousLink
-				right: (aNode nextLink mergeHeapNode: self)
-				rankComparer: #< ]
+				right: (aNode nextLink mergeHeapNode: self) ]
 ```
-where
+the latter message relies on the following auxiliaries
 ```smalltalk
-LeftistHeapNode>>insert: aValue left: leftHeap right: rightHeap rankComparer: aBlock
-	| v w |
+LeftistHeapNode>>insert: aValue left: leftHeap right: rightHeap
+	| v w heap |
 	v := leftHeap rank.
 	w := rightHeap rank.
-	^ (aBlock value: v value: w)
-		ifTrue: [ self class new
+	heap := self class new
+		value: aValue;
+		yourself.
+	(self isRank: v lessThan: w)
+		ifTrue: [ heap
 				rank: v + 1;
-				value: aValue;
 				previousLink: rightHeap;
-				nextLink: leftHeap;
-				yourself ]
-		ifFalse: [ self class new
+				nextLink: leftHeap ]
+		ifFalse: [ heap
 				rank: w + 1;
-				value: aValue;
 				previousLink: leftHeap;
-				nextLink: rightHeap;
-				yourself ]
+				nextLink: rightHeap ].
+	^ heap
+
+LeftistHeapNode>>isRank: i lessThan: j
+	^ i < j
 ```
 
 ## `min`
