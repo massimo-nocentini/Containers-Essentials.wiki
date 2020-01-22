@@ -1,12 +1,11 @@
-According to [Okasaki], a **leftist heap** is a heap-ordered binary tree that satisfy the following:
+According to [Okasaki], a **leftist heap** is a heap-ordered binary tree that satisfies the following
 
 >**Leftist property**.<br>
 The rank of any left child is at least as large as the rank of its right sibling. <br>
 
 The rank of a node is defined to be the length of its *right spine* (i.e., the rightmost path from the node in question to an empty node); a simple consequence of the leftist property is that the right spine of any node is always the shortest path to an empty node.
 
-We represent a leftist heap with the usual representation of binary trees attaching to each node the corresponding *rank* value; thus, an empty heap looks like 
-
+We represent a leftist heap with the usual representation of binary trees attaching to each node ▢ the corresponding *rank* value `r` as ▢<sub>(`r`)</sub>; in particular, the empty heap uses the • symbol and looks like this
 <div align="center">
 <img src="https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/empty.png"/>
 </div>
@@ -93,7 +92,7 @@ LeftistHeapNode>>min
 	^ self value
 ```
 
-## `pop:`
+## `pop`
 
 ```smalltalk
 LeftistHeapEmpty>>pop
