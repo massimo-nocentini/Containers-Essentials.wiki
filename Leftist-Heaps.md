@@ -20,7 +20,7 @@ DoubleLink
     LeftistHeapEmpty
     LeftistHeapNode
 ```
-inheriting from `DoubleLink` because it encodes the basic blocks (namely `previousLink`, `nextLink` and `value`) to represent binary trees already. 
+inheriting from `DoubleLink` because it encodes the basic blocks (namely `previousLink`, `nextLink` and `value`) to represent binary trees already. Moreover, `LeftistHeap` also provides accessors for the instance variable `rank`.
 
 The API is described in the following sections, where each one of them describes a message that a `LeftistHeap` object understands.
 
@@ -61,7 +61,9 @@ LeftistHeapNode>>mergeHeapNode: aNode
 				left: aNode previousLink
 				right: (aNode nextLink mergeHeapNode: self)
 				rankComparer: #< ]
-
+```
+where
+```smalltalk
 LeftistHeapNode>>insert: aValue left: leftHeap right: rightHeap rankComparer: aBlock
 	| v w |
 	v := leftHeap rank.
@@ -81,7 +83,7 @@ LeftistHeapNode>>insert: aValue left: leftHeap right: rightHeap rankComparer: aB
 				yourself ]
 ```
 
-## `min:`
+## `min`
 
 ```smalltalk
 LeftistHeapEmpty>>min
@@ -111,7 +113,34 @@ LeftistHeapNode>>isEmpty
 	^ false
 ```
 
----
+## `asLeftishHeap`
+
+```smalltalk
+SequenceableCollection>>asLeftishHeap
+	^ LeftistHeap forSequenceableCollection: self
+
+ArrayedCollection>>asLeftishHeap
+	^ LeftistHeap forArrayedCollection: self from: 1 to: self size
+```
+where the two class messages look like
+```smalltalk
+LeftistHeap class>>forSequenceableCollection: aCollection
+	^ aCollection inject: self empty into: #add:
+
+LeftistHeap class>>forArrayedCollection: aCollection from: low to: high
+	| diff |
+	diff := high - low.
+	^ diff = 0
+		ifTrue: [ self leaf: (aCollection at: high)	"Because `high` equals `low`." ]
+		ifFalse: [ | middle left right |
+			middle := diff // 2 + low.
+			left := self forArrayedCollection: aCollection from: low to: middle.
+			right := self
+				forArrayedCollection: aCollection
+				from: middle + 1
+				to: high.
+			left merge: right ]
+```
 
 ## `empty`
 
@@ -132,18 +161,6 @@ LeftistHeap class>>leaf: anObject
 		previousLink: self empty;
 		nextLink: self empty;
 		yourself
-```
-
-## `fromSequenceableCollection:`
-
-```smalltalk
-LeftistHeap class>>fromSequenceableCollection: aCollection
-	^ aCollection size = 1
-		ifTrue: [ self leaf: aCollection first ]
-		ifFalse: [ | halves |
-			halves := aCollection halves.
-			(self fromSequenceableCollection: halves first)
-				merge: (self fromSequenceableCollection: halves second) ]
 ```
 
 # Examples
