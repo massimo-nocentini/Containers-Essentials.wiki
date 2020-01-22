@@ -13,6 +13,17 @@ We represent a leftist heap with the usual representation of binary trees attach
 
 # Implementation
 
+The hierarchical structure of the required classes is
+```
+DoubleLink
+  LeftistHeap
+    LeftistHeapEmpty
+    LeftistHeapNode
+```
+inheriting from `DoubleLink` because it encodes the basic blocks (namely `previousLink`, `nextLink` and `value`) to represent binary trees already. 
+
+The API is described in the following sections, where each one of them describes a message that a `LeftistHeap` object understands.
+
 ## `add:`
 
 ```smalltalk
