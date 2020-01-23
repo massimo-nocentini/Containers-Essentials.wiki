@@ -120,7 +120,7 @@ SequenceableCollection>>asLeftishHeap
 	^ LeftistHeap forSequenceableCollection: self
 
 ArrayedCollection>>asLeftishHeap
-	^ LeftistHeap forArrayedCollection: self from: 1 to: self size
+	^ LeftistHeap forArrayedCollection: self
 ```
 where the two class messages look like
 ```smalltalk
@@ -128,18 +128,30 @@ LeftistHeap class>>forSequenceableCollection: aCollection
 	^ aCollection inject: self empty into: #add:
 
 LeftistHeap class>>forArrayedCollection: aCollection from: low to: high
+	^ aCollection bisect: #merge: baseBlock: [ :each | self leaf: each ]
+```
+
+that lies on the bisect folding coded in
+
+```smalltalk
+ArrayedCollection>>bisect: mergeBlock from: low to: high baseBlock: baseBlock
 	| diff |
 	diff := high - low.
 	^ diff = 0
-		ifTrue: [ self leaf: (aCollection at: high)	"Because `high` equals `low`." ]
+		ifTrue: [ baseBlock value: (self at: high)	"Because `high` equals `low`." ]
 		ifFalse: [ | middle left right |
 			middle := diff // 2 + low.
-			left := self forArrayedCollection: aCollection from: low to: middle.
+			left := self
+				bisect: mergeBlock
+				from: low
+				to: middle
+				baseBlock: baseBlock.
 			right := self
-				forArrayedCollection: aCollection
+				bisect: mergeBlock
 				from: middle + 1
-				to: high.
-			left merge: right ]
+				to: high
+				baseBlock: baseBlock.
+			mergeBlock value: left value: right ]
 ```
 
 ## `empty`
@@ -183,6 +195,9 @@ Of course, we can go backwards and empty it by repeat sending the `pop` message:
 |![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-5.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-4.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-3.png)|
 |![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-2.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-1.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-0.png)|
 
+We can also insert the same elements according to bisection folding to obtain the heap
+
+![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-bisect.png)
 
 ## A more complex example
 
