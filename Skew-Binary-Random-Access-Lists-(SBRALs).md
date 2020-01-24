@@ -3,6 +3,7 @@
 ## Up to 20
 
 A step-wise construction inserting from `(1 to: 20)` looks as follows:
+
 ![](https://github.com/massimo-nocentini/dsst/blob/master/images/SBRALs/20-add-1.png)
 ---
 ![](https://github.com/massimo-nocentini/dsst/blob/master/images/SBRALs/20-add-2.png)
