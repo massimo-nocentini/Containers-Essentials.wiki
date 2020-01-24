@@ -1,5 +1,3 @@
-# Dense representation
-
 |Decimal|Skew, dense|Skew, sparse|
 |---|---|---|
 |0| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-0.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/sparse-increment-0.png)|
