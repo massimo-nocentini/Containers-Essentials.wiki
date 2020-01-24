@@ -1,0 +1,55 @@
+# Dense representation
+
+|Decimal|Skew|
+|---|---|
+|0| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-0.png)|
+|1| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-1.png)|
+|2| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-2.png)|
+|3| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-3.png)|
+|4| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-4.png)|
+|5| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-5.png)|
+|6| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-6.png)|
+|7| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-7.png)|
+|8| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-8.png)|
+|9| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-9.png)|
+|10| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-10.png)|
+|11| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-11.png)|
+|12| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-12.png)|
+|13| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-13.png)|
+|14| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-14.png)|
+|15| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-15.png)|
+|16| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-16.png)|
+|17| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-17.png)|
+|18| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-18.png)|
+|19| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-19.png)|
+|20| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-20.png)|
+|21| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-21.png)|
+|22| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-22.png)|
+|23| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-23.png)|
+|24| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-24.png)|
+|25| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-25.png)|
+|26| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-26.png)|
+|27| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-27.png)|
+|28| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-28.png)|
+|29| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-29.png)|
+|30| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-30.png)|
+|31| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-31.png)|
+|32| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-32.png)|
+|33| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-33.png)|
+|34| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-34.png)|
+|35| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-35.png)|
+|36| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-36.png)|
+|37| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-37.png)|
+|38| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-38.png)|
+|39| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-39.png)|
+|40| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-40.png)|
+|41| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-41.png)|
+|42| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-42.png)|
+|43| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-43.png)|
+|44| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-44.png)|
+|45| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-45.png)|
+|46| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-46.png)|
+|47| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-47.png)|
+|48| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-48.png)|
+|49| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-49.png)|
+|50| ![](https://github.com/massimo-nocentini/dsst/blob/master/images/skew-binary-numbers/dense-increment-50.png)|
