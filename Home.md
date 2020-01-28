@@ -6,6 +6,6 @@ The following data structures are currently provided:
 - Graphs
 - Heaps
    - [Leftist](https://github.com/massimo-nocentini/dsst/wiki/Leftist-Heaps)
-   - Binomial
+   - [Binomial](https://github.com/massimo-nocentini/dsst/wiki/Binomial-Heaps)
 - [Skew Binary (Canonical) Numbers](https://github.com/massimo-nocentini/dsst/wiki/Skew-Binary-Numbers)
    - [Skew Binary Random Access Lists (SBRALs)](https://github.com/massimo-nocentini/dsst/wiki/Skew-Binary-Random-Access-Lists-(SBRALs))
