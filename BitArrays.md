@@ -8,7 +8,7 @@ Quoting again from the same source as done above:
 
 # API
 
-## Constructors
+## Class side
 
 ### `BitArray>>empty`
 The message send `BitArray empty` produces an empty set, represented as
@@ -59,7 +59,7 @@ booleansBitArray
 ```
 holds in the following messages.
 
-### `BitArray<<bitOf:`
+### `BitArray>>bitOf:`
 ```smalltalk
 testBitOf
     | ba |
