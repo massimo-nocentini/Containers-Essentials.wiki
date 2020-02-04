@@ -10,7 +10,9 @@ Quoting again from the same source as done above:
 
 ## Constructors
 
-### `BitArray empty`
+### `BitArray>>empty`
+The message send `BitArray empty` produces an empty set, represented as
+
 ![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/empty.png)
 
 ### `BitArray>>new:withAll:`
@@ -44,6 +46,50 @@ An alternating array of zeros and ones is built by `(BitArray new: 64 tabulate: 
 While an array with 4000 elements set randomly can be built with `BitArray new: 4000 tabulate: [ :i | {true . false} atRandom ]`
 
 ![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/randomTabulate.png)
+
+## Instance side
+
+Let
+```smalltalk
+booleansBitArray
+    ^ BitArray
+        booleans:
+            {true . false . true . true . false . true . true . true . false . false.
+            true . true . false . true}
+```
+holds in the following messages.
+
+### `BitArray<<bitOf:`
+```smalltalk
+testBitOf
+    | ba |
+    ba := self booleansBitArray.
+    self
+        assert: ((1 to: ba nbits) collect: [ :i | ba bitOf: i ])
+        equals:
+            #(true false true true false true true true false false true true false true)
+```
+
+### `BitArray>>extend:withAll:`
+
+Let `ba := self booleansBitArray.` in 
+
+|Extending|BitArrays|
+|---|---|
+|`ba extend: ba nbits + 4 withAll: false`|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/extendWithFalses.png)|
+|`ba extend: ba nbits + 4 withAll: true`|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/extendWithTrues.png)|
+
+### `BitArray>><<`
+
+Repeatedly shifting `ba := self booleansBitArray.` by `(0 to: ba nbits)` yields
+
+||||||
+|---|---|---|---|---|
+|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-0.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-1.png)|
+![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-2.png)|
+![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-3.png)|
+![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-4.png)|
+
 
 # Upstream Standard ML implementation
 
