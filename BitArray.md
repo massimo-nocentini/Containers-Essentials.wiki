@@ -100,7 +100,7 @@ Repeatedly slicing `ba := self booleansBitArray` by `(1 to: ba nbits + 1)` yield
 |![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-11.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-12.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-13.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-14.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-15.png)|
 
 
-# Upstream Standard ML implementation
+# Original Standard ML implementation
 
 Our implementation is a port of the one provided by [SMLofNJ](http://www.smlnj.org/), here we report the complete structure that can be originally found in the tarball http://smlnj.cs.uchicago.edu/dist/working/110.96/smlnj-lib.tgz; for the sake of clarity, we maintain the basic code structure with some minor changes (iterations replace tail-call recursive calls, naming variables and the use of auxiliary messages in the spirit of Smalltalk).
 
