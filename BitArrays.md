@@ -81,7 +81,7 @@ Let `ba := self booleansBitArray` in
 
 ### `BitArray>><<`
 
-Repeatedly shifting `ba := self booleansBitArray` by `(0 to: ba nbits)` yields
+Repeatedly shifting `ba := self booleansBitArray` by `(0 to: ba nbits) collect: [ :i | ba << i]` yields
 
 ||||||
 |---|---|---|---|---|
