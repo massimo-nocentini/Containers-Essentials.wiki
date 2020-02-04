@@ -91,13 +91,13 @@ Repeatedly shifting `ba := self booleansBitArray` by `(0 to: ba nbits)` yields
 
 ### `BitArray>>slice:len:`
 
-Repeatedly slicing `ba := self booleansBitArray` by `(1 to: ba nbits)` yields
+Repeatedly slicing `ba := self booleansBitArray` by `(1 to: ba nbits + 1)` yields
 
 ||||||
 |---|---|---|---|---|
-|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-0.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-1.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-2.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-3.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-4.png)|
-|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-5.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-6.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-7.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-8.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-9.png)|
-|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-10.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-11.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-12.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-13.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-14.png)|
+|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-1.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-2.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-3.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-4.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-5.png)|
+|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-6.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-7.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-8.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-9.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-10.png)|
+|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-11.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-12.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-13.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-14.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/slice-15.png)|
 
 
 # Upstream Standard ML implementation
