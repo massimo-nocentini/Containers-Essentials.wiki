@@ -85,10 +85,9 @@ Repeatedly shifting `ba := self booleansBitArray.` by `(0 to: ba nbits)` yields
 
 ||||||
 |---|---|---|---|---|
-|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-0.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-1.png)|
-![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-2.png)|
-![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-3.png)|
-![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-4.png)|
+|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-0.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-1.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-2.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-3.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-4.png)|
+|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-5.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-6.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-7.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-8.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-9.png)|
+|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-10.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-11.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-12.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-13.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-14.png)|
 
 
 # Upstream Standard ML implementation
