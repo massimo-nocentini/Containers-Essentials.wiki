@@ -6,6 +6,43 @@ According to the Wikipedia's article ([link](https://en.wikipedia.org/wiki/Bit_a
 Quoting again from the same source as done above:
 >A bit array is a mapping from some domain (almost always a range of integers) to values in the set {0, 1}. The values can be interpreted as dark/light, absent/present, locked/unlocked, valid/invalid, et cetera. The point is that there are only two possible values, so they can be stored in one bit. As with other arrays, the access to a single bit can be managed by applying an index to the array. Assuming its size (or length) to be n bits, the array can be used to specify a subset of the domain (e.g. {0, 1, 2, ..., n−1}), where a 1-bit indicates the presence and a 0-bit the absence of a number in the set. This set data structure uses about `n/w` words of space, where `w` is the number of bits in each machine word. Whether the least significant bit (of the word) or the most significant bit indicates the smallest-index number is largely irrelevant, but the former tends to be preferred (on little-endian machines).
 
+# Ctors
+
+## `BitArray empty`
+![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/empty.png)
+
+## `BitArray>>new:withAll:`
+
+On one hand, `BitArray new: 10 withAll: false` builds
+
+![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/withAllFalses.png)
+
+On the other hand, `(BitArray new: 10 withAll: true)` builds 
+
+![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/withAllTrues.png)
+
+## `BitArray>>new:bits:`
+
+Elements that are selected in the set can be specified by position as with `BitArray new: 10 bits: {2 . 3 . 6 . 8 . 10}`
+
+![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/newBits.png)
+
+## `BitArray>>booleans:`
+
+`BitArray booleans: {true . false . true . true . false . true . true . true . false . false. true . true . false . true}` builds 
+
+![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/booleans.png)
+
+## `(BitArray>>new:tabulate:)`
+
+An alternating array of zeros and ones is built by `(BitArray new: 64 tabulate: #even)`
+
+![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/evens.png)
+
+While an array with 4000 elements set randomly can be built with `BitArray new: 4000 tabulate: [ :i | {true . false} atRandom ]`
+
+![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/randomTabulate.png)
+
 # Upstream Standard ML implementation
 
 Our implementation is a port of the one provided by [SMLofNJ](http://www.smlnj.org/), here we report the complete structure that can be originally found in the tarball http://smlnj.cs.uchicago.edu/dist/working/110.96/smlnj-lib.tgz; for the sake of clarity, we maintain the basic code structure with some minor changes (iterations replace tail-call recursive calls, naming variables and the use of auxiliary messages in the spirit of Smalltalk).
