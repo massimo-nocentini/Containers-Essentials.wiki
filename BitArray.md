@@ -33,7 +33,7 @@ Elements that are selected in the set can be specified by position as with `BitA
 
 ![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/booleans.png)
 
-## `(BitArray>>new:tabulate:)`
+## `BitArray>>new:tabulate:`
 
 An alternating array of zeros and ones is built by `(BitArray new: 64 tabulate: #even)`
 
