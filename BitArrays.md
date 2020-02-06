@@ -83,11 +83,22 @@ Let `ba := self booleansBitArray` in
 
 Repeatedly shifting `ba := self booleansBitArray` by `(0 to: ba nbits) collect: [ :i | ba << i]` yields
 
-||||||
+|Shifts by 0, 5, 10|Shifts by 1, 6, 11|Shifts by 2, 7, 12|Shifts by 3, 8, 13|Shifts by 4, 9, 14|
 |---|---|---|---|---|
 |![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-0.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-1.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-2.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-3.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-4.png)|
 |![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-5.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-6.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-7.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-8.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-9.png)|
 |![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-10.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-11.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-12.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-13.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/lshift-14.png)|
+
+### `BitArray>>>>`
+
+Repeatedly shifting `ba := self booleansBitArray` by `(0 to: ba nbits) collect: [ :i | ba >> i]` yields
+
+|Shifts by 0, 5, 10|Shifts by 1, 6, 11|Shifts by 2, 7, 12|Shifts by 3, 8, 13|Shifts by 4, 9, 14|
+|---|---|---|---|---|
+|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/rshift-0.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/rshift-1.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/rshift-2.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/rshift-3.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/rshift-4.png)|
+|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/rshift-5.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/rshift-6.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/rshift-7.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/rshift-8.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/rshift-9.png)|
+|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/rshift-10.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/rshift-11.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/rshift-12.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/rshift-13.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/BitArrays/rshift-14.png)|
+
 
 ### `BitArray>>slice:len:`
 
