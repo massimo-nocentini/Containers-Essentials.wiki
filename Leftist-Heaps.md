@@ -7,7 +7,7 @@ The rank of a node is defined to be the length of its *right spine* (i.e., the r
 
 We represent a leftist heap with the usual representation of binary trees attaching to each node ▢ the corresponding *rank* value `r` as ▢<sub>(`r`)</sub>; in particular, the empty heap uses the • symbol and looks like
 <div align="center">
-<img src="https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/empty.png"/>
+<img src="https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/empty.svg"/>
 </div>
 
 # Implementation
@@ -183,34 +183,34 @@ With respect to the construction given in [Wikipedia](https://en.wikipedia.org/w
 
 |Steps 1, 4 and 7|Steps 2, 5 and 8|Steps 3, 6 and 9|
 |:---:|:---:|:---:|
-|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-1.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-2.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-3.png)|
-|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-4.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-5.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-6.png)|
-|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-7.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-8.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-9.png)|
+|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-1.svg)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-2.svg)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-3.svg)|
+|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-4.svg)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-5.svg)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-6.svg)|
+|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-7.svg)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-8.svg)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-add-9.svg)|
 
 Of course, we can go backwards and empty it by repeat sending the `pop` message:
 
 |Steps 1, 4 and 7|Steps 2, 5 and 8|Steps 3, 6 and 9|
 |:---:|:---:|:---:|
-|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-8.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-7.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-6.png)|
-|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-5.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-4.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-3.png)|
-|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-2.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-1.png)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-0.png)|
+|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-8.svg)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-7.svg)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-6.svg)|
+|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-5.svg)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-4.svg)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-3.svg)|
+|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-2.svg)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-1.svg)|![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-pop-0.svg)|
 
 We can also insert the same elements according to bisection folding to obtain the heap
 
-![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-bisect.png)
+![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/wikipedia-bisect.svg)
 
 ## A more complex example
 
 On one hand, inserting 40 *already sorted* elements, namely the interval `(1 to: 40)`, into a leftist heap produces the following representation:
 
-![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/sorted.png)
+![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/sorted.svg)
 
 On the other hand, inserting the same element in reversed order produces:
 
-![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/reversed.png)
+![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/reversed.svg)
 
 Finally, shuffling the 40 elements and inserting them produces:
 
-![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/shuffled.png)
+![](https://github.com/massimo-nocentini/dsst/blob/master/images/leftist-heaps/shuffled.svg)
 
 [Okasaki]: https://doi.org/10.1017/CBO9780511530104.004 "[Okasaki, C. (1998). Some Familiar Data Structures in a Functional Setting. In Purely Functional Data Structures (pp. 17-30). Cambridge: Cambridge University Press]"
