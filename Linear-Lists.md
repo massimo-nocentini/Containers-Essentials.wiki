@@ -1,0 +1,2 @@
+Don Knuth writes:
+>With a **stack** we always remove the *youngest* item currently in the list, namely the one that has been inserted more recently than any other. <br>With a **queue** just the opposite is true. The *oldest* item is always removed; the nodes leave the list in the same order as they entered it.
