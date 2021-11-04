@@ -1,23 +1,8 @@
 ```smalltalk
-printDuration: aDuration on: aStream scales: scales
-
-	| ns i scale |
-	ns := aDuration asNanoSeconds.
-	
-	[ i := 1 ]
-		for: [ 
-			i <= scales size and: [ 
-				| s |
-				s := scales at: i.
-				(ns quo: s key) isZero ] ]
-		do: [  ]
-		then: [ i := i + 1 ].
-
-	i := i min: scales size.
-	scale := scales at: i.
-
-	aStream
-		nextPutAll: (ns / scale key) asFloat asString;
-		nextPutAll: ' ';
-		nextPutAll: scale value
-```
+ { 
+									                  (3600e9 -> 'hour').
+									                  (60e9 -> 'min').
+									                  (1e9 -> 'sec').
+									                  (1e6 -> 'millisec').
+									                  (1e3 -> 'microsec').
+									                  (1 -> 'nanosec') } ```
