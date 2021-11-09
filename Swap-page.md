@@ -1,9 +1,12 @@
 ```smalltalk
- { 
-									                  (3600e9 -> 'hour').
-									                  (60e9 -> 'min').
-									                  (1e9 -> 'sec').
-									                  (1e6 -> 'millisec').
-									                  (1e3 -> 'microsec').
-									                  (1 -> 'nanosec') } 
+ paddedWithGoldenRatio
+
+	| pad |
+	pad := self extent * Float silverRatio / 2 in: [ :extent | 
+		       extent x max: extent y ].
+
+	^ RSComposite new
+		  shapes: { self };
+		  padding: pad;
+		  yourself
 ```
